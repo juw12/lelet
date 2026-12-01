@@ -159,6 +159,14 @@
         "regulars": 1,
         "letters": 1
       }
+    },
+    {
+      "at": "2026-12-01T07:52:12.045Z",
+      "counts": {
+        "testers": 6,
+        "regulars": 1,
+        "letters": 1
+      }
     }
   ],
   "final": null,
