@@ -1,10 +1,10 @@
 # Lelet launch test
 
-Updated Wed 2 Dec 2026, 21:35 WIB. Written by a script, not by hand.
+Updated Fri 4 Dec 2026, 02:00 WIB. Written by a script, not by hand.
 
 **The launch test is running.**
 
-Still below the stop line. 11 day(s) left; counting ends Sun 13 Dec 2026, 00:00 WIB.
+Still below the stop line. 9 day(s) left; counting ends Sun 13 Dec 2026, 00:00 WIB.
 
 | What is counted | Counted | Needed | Stop line |
 | --- | ---: | ---: | --- |
@@ -15,7 +15,7 @@ Still below the stop line. 11 day(s) left; counting ends Sun 13 Dec 2026, 00:00 
 ## Raw counts
 
 - Zero point (Sat 28 Nov 2026, 07:38 WIB): 6 / 1 / 1
-- Latest (Wed 2 Dec 2026, 21:35 WIB): 6 / 1 / 1
+- Latest (Fri 4 Dec 2026, 02:00 WIB): 6 / 1 / 1
 
 Order: first test / ten tests / letter sent. Counted = latest minus zero point.
 
