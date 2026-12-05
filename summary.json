@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "name": "Lelet",
-  "updated": "2026-12-05T00:01:58.887Z",
-  "updatedText": "Sat 5 Dec 2026, 07:01 WIB",
+  "updated": "2026-12-05T23:24:14.023Z",
+  "updatedText": "Sun 6 Dec 2026, 06:24 WIB",
   "phase": "running",
   "outcome": "stop",
   "headline": "The launch test is running. Still below the stop line.",
@@ -38,7 +38,7 @@
     "atText": "Sat 5 Dec 2026, 23:59 WIB"
   },
   "daysToStart": 0,
-  "daysLeft": 8,
+  "daysLeft": 7,
   "lateBaseline": false,
   "raw": {
     "baseline": {
@@ -48,7 +48,7 @@
       "letters": 1
     },
     "latest": {
-      "at": "2026-12-05T00:01:58.887Z",
+      "at": "2026-12-05T23:24:14.023Z",
       "testers": 6,
       "regulars": 1,
       "letters": 1
