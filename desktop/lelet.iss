@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{9C447A02-627C-53AC-A77E-EC0FC8ABA3A1}
 AppName=Lelet
 AppVersion={#AppVersion}
 AppVerName=Lelet {#AppVersion}
