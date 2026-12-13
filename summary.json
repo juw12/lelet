@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "name": "Lelet",
-  "updated": "2026-12-12T08:55:46.252Z",
-  "updatedText": "Sat 12 Dec 2026, 15:55 WIB",
-  "phase": "running",
+  "updated": "2026-12-13T07:00:08.844Z",
+  "updatedText": "Sun 13 Dec 2026, 14:00 WIB",
+  "phase": "final",
   "outcome": "stop",
-  "headline": "The launch test is running. Still below the stop line.",
-  "nextStep": null,
+  "headline": "The launch test is over. The stop line was crossed: fewer than 10 devices tested, or no letter was sent.",
+  "nextStep": "Next step agreed before launch: write down why people stopped, and stop or change the idea.",
   "totals": {
     "testers": 0,
     "regulars": 0,
@@ -38,7 +38,7 @@
     "atText": "Sat 5 Dec 2026, 23:59 WIB"
   },
   "daysToStart": 0,
-  "daysLeft": 1,
+  "daysLeft": 0,
   "lateBaseline": false,
   "raw": {
     "baseline": {
@@ -48,7 +48,7 @@
       "letters": 1
     },
     "latest": {
-      "at": "2026-12-12T08:55:46.252Z",
+      "at": "2026-12-13T07:00:05.754Z",
       "testers": 6,
       "regulars": 1,
       "letters": 1
@@ -59,7 +59,7 @@
     "repo": "https://github.com/juw12/lelet",
     "status": "https://github.com/juw12/lelet/blob/launch-status/STATUS.md",
     "launchIssue": "https://github.com/juw12/lelet/issues/6",
-    "verdictIssue": null
+    "verdictIssue": "https://github.com/juw12/lelet/issues/9"
   },
   "needsMe": [
     {

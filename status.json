@@ -247,9 +247,25 @@
         "regulars": 1,
         "letters": 1
       }
+    },
+    {
+      "at": "2026-12-13T07:00:05.754Z",
+      "counts": {
+        "testers": 6,
+        "regulars": 1,
+        "letters": 1
+      }
     }
   ],
-  "final": null,
-  "issue": null,
+  "final": {
+    "at": "2026-12-13T07:00:05.754Z",
+    "outcome": "stop",
+    "totals": {
+      "testers": 0,
+      "regulars": 0,
+      "letters": 0
+    }
+  },
+  "issue": 9,
   "launchIssue": 6
 }
